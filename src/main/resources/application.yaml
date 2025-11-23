@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/SpringStudy
+    username: root
+    password: 123456
+  security:
+    jwt:
+      key: sq1yawn20040107
+      expire: 7
+  mail:
+    host: smtp.qq.com
+    port: 465
+    username: 2387496530@qq.com
+    password: zbqcrvcsjwkgebib
+    default-encoding: UTF-8
+    properties:
+      mail:
+        debug: true
+        smtp:
+          socketFactory:
+            class: javax.net.ssl.SSLSocketFactory
